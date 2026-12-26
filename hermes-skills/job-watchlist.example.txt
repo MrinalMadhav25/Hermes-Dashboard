@@ -1,0 +1,30 @@
+# Company job boards for job-scout (public feeds, no login).
+# Format: <ats>:<slug>   ats = greenhouse | lever | ashby
+# Lines starting with # are ignored. Add a company by copying the slug from its careers URL:
+#   job-boards.greenhouse.io/SLUG  ->  greenhouse:SLUG
+#   jobs.lever.co/SLUG             ->  lever:SLUG
+#   jobs.ashbyhq.com/SLUG          ->  ashby:SLUG
+# Every slug below was checked on 21 Dec 2026: the feed exists and had India-based postings.
+
+# Greenhouse
+greenhouse:hackerrank
+greenhouse:commerceiq
+greenhouse:karat
+greenhouse:databricks
+greenhouse:stripe
+greenhouse:okta
+greenhouse:samsara
+greenhouse:groww
+
+# Lever
+lever:cred
+lever:meesho
+lever:zeta
+lever:hevodata
+lever:fampay
+lever:acceldata
+lever:safe
+
+# Ashby
+ashby:atlan
+ashby:cartesia
